@@ -14,10 +14,6 @@
 [<img align="left" alt="GitHub" width="15px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />][githuboficial]
 
 
----
-
-
-
 [visualstudioofficial]: https://code.visualstudio.com
 [html5official]: https://html5.org
 [jsoficial]: https://developer.mozilla.org/en-US/docs/Web/JavaScript
